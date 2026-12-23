@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tile Me More</title>
+<meta name="description" content="Draw anything. It bends your doodle just enough to fill the page with no gaps.">
+<meta property="og:title" content="Tile Me More">
+<meta property="og:description" content="Draw anything. It bends your doodle just enough to fill the page with no gaps.">
+<meta property="og:image" content="https://ayazai.github.io/tile-me-more/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="plane" aria-label="The page filled with copies of the doodle. Drag to move, scroll or pinch to zoom."></canvas>
+<div class="bar"><label for="bend">My doodle</label><input id="bend" type="range" min="0" max="1" step="0.005" value="1"><span>No gaps</span></div>
+<aside>
+  <h1>Tile Me More</h1>
+  <p>Draw anything. It bends your doodle just enough to fill the page with no gaps.</p>
+  <div class="pad"><canvas id="pad" width="800" height="800" aria-label="Drawing pad"></canvas><div id="hint" hidden>Draw one closed shape.<br>Then give it a face.</div></div>
+  <div class="row tools">
+    <button id="draw" class="grow" aria-pressed="true">Draw</button>
+    <button id="push" class="grow" aria-pressed="false">Push edge</button>
+    <button id="undo">Undo</button>
+    <button id="clear">Clear</button>
+  </div>
+  <p id="say" role="status"></p>
+  <div id="ways" aria-label="Ways to fit it"></div>
+  <h2>Or start from one of these</h2>
+  <div id="samples"></div>
+  <h2>Colours</h2>
+  <div id="inks"></div>
+  <h2>Keep it</h2>
+  <div class="row">
+    <select id="size" aria-label="Picture size"><option value="3840,2160">Desktop wallpaper</option><option value="1290,2796">Phone wallpaper</option><option value="2480,3508">A4 page</option></select>
+    <button id="png">Save picture</button>
+    <button id="svg">Save SVG</button>
+    <button id="link" class="grow">Copy link</button>
+  </div>
+  <small>Everything runs on your device. This is geometry and a search, not AI. <a href="https://github.com/AyazAI/tile-me-more">How it works, and the code</a></small>
+</aside>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
